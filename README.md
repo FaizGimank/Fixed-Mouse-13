@@ -25,6 +25,3 @@ Requires: JDK 17, Android platform jar, aapt, aidl, an AOSP dalvik-exchange
 ## Not included in this repo
 - `key.jks` (signing key — keep private)
 - `out/` (build output / generated APK)
-
-## License
-No license chosen yet — all rights reserved by default until the author adds one.
